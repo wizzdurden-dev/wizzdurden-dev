@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Arda%20Savcu&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Semi-Stack%20Developer%20%7C%206%20Years%20Experience&descAlignY=51&descAlign=50)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Wizz%20Durden&fontSize=60&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Semi-Stack%20Developer%20%7C%206%20Years%20Experience&descAlignY=51&descAlign=50)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Design+%2B+Technology+%2B+User+Experience;Building+Beautiful+%26+Functional+Solutions)](https://git.io/typing-svg)
 
@@ -22,7 +22,7 @@ Semi-Stack developer passionate about creating seamless user experiences at the 
 
 **Focus Areas:**
 ```typescript
-const arda = {
+const wizz = {
     interests: ["AI Development", "UI/UX Design", "Full-Stack Architecture"],
     currentlyLearning: ["AI-Assisted Development", "Modern Web Frameworks"],
     toolbox: ["React", "Next.js", "TypeScript", "Node.js"],
