@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Design+%2B+Technology+%2B+User+Experience;Building+Beautiful+%26+Functional+Solutions)](https://git.io/typing-svg)
 
 <p align="center">
-  <a href="https://unifor.info"><img src="https://img.shields.io/badge/🌐_harda.dev-000000?style=for-the-badge"/></a>
+  <a href="https://unifor.info"><img src="https://img.shields.io/badge/🌐_unifor.info-000000?style=for-the-badge"/></a>
   <a href="https://www.linkedin.com/in/mustafa-said-g%C3%BCl-8727a8396/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://wizzdurden.medium.com"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
   <a href="https://www.instagram.com/wizzdurden/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
